@@ -1,0 +1,15 @@
+{
+  "category": "messaging",
+  "type": "spam",
+  "source_identifier": "mail.spammer.com",
+  "evidence_source": "spamtrap",
+  "confidence": 0.99,
+  
+  "protocol": "smtp",
+  "smtp_from": "noreply@prize-winner.com",
+  "smtp_to": ["victim@example.cz"],
+  "subject": "Congratulations! You've Won $1,000,000",
+  "message_count": 1000,
+  "first_seen": "2026-12-15T08:00:00Z",
+  "last_seen": "2026-12-15T18:00:00Z"
+}

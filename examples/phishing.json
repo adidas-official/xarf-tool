@@ -1,0 +1,19 @@
+{
+  "category": "content",
+  "type": "phishing",
+  "url": "https://example.phishing.com/login",
+  "source_identifier": "192.168.1.100",
+  "evidence_source": "manual_analysis",
+  
+  "ticket_id": "TICKET-001",
+  
+  "type_specific": {
+    "target_brand": "Amazon",
+    "cloned_site": "https://amazon.com",
+    "lure_type": "account_suspension"
+  },
+  
+  "evidence": [
+    {"type": "screenshot", "path": "screenshots/2026-12-16_14_44_10.png", "description": "Phishing page screenshot"}
+  ]
+}

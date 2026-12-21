@@ -1,0 +1,23 @@
+{
+  "category": "content",
+  "type": "fraud",
+  "url": "https://investment-crypto.trade/guaranteed-returns",
+  "source_identifier": "203.0.113.50",
+  "evidence_source": "user_report",
+  "confidence": 0.85,
+  
+  "type_specific": {
+    "fraud_type": "investment",
+    "claimed_entity": "CryptoReturns Ltd",
+    "payment_methods": ["cryptocurrency", "wire_transfer"],
+    "loss_amount": {
+      "currency": "USD",
+      "amount": 50000
+    }
+  },
+  
+  "evidence": [
+    {"type": "screenshot", "path": "screenshots/fraud_page.png", "description": "Fraud site screenshot"},
+    {"type": "html", "path": "evidence/fraud_page.html", "description": "HTML source"}
+  ]
+}

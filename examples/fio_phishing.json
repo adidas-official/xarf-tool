@@ -1,0 +1,30 @@
+{
+  "category": "content",
+  "type": "phishing",
+  "source_identifier": "sluzby-cz24.com",
+  "url": "https://overit-6q7q-fio.sluzby-cz24.com/login?sid=72640e2e35eb837f7b3aa42509f8f815",
+  "evidence_source": "manual_analysis",
+  "confidence": 0.75,
+  "description": "Phishing reported by CSIRT.CZ",
+  
+  "ticket_id": "2026121628000311",
+  
+  "reporter": {
+    "org": "CSIRT.CZ",
+    "contact": "abuse+2026121628000311@csirt.cz",
+    "domain": "csirt.cz"
+  },
+  "sender": {
+    "org": "CSIRT.CZ",
+    "contact": "abuse+2026121628000311@csirt.cz",
+    "domain": "csirt.cz"
+  },
+  
+  "type_specific": {
+    "target_brand": "Fio banka",
+    "cloned_site": "https://www.fio.cz",
+    "lure_type": "account_suspension",
+    "credential_fields": ["username", "password", "token"],
+    "submission_url": "https://overit-6q7q-fio.sluzby-cz24.com/login?sid=72640e2e35eb837f7b3aa42509f8f815"
+  }
+}

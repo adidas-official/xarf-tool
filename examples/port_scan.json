@@ -1,0 +1,15 @@
+{
+  "category": "connection",
+  "type": "port_scan",
+  "source_identifier": "198.51.100.10",
+  "evidence_source": "honeypot",
+  "confidence": 0.98,
+  
+  "protocol": "tcp",
+  "target_port": 22,
+  "source_port": 45678,
+  "first_seen": "2026-12-16T10:00:00Z",
+  "last_seen": "2026-12-16T10:15:00Z",
+  "attempt_count": 250,
+  "scan_signature": "masscan"
+}
